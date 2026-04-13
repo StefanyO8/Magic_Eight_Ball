@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:background="@drawable/background">
+
+    <ImageView
+        android:layout_width="420dp"
+        android:layout_height="420dp"
+        android:background="@drawable/circle"
+        android:backgroundTint="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:layout_width="400dp"
+        android:layout_height="400dp"
+        android:background="@drawable/circle"
+        android:backgroundTint="@color/darkC"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/innerCircle"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:background="@drawable/circle"
+        android:backgroundTint="@color/lightC"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:id="@+id/triangle"
+        android:background="@drawable/triangle"
+        android:backgroundTint="@color/blue"
+        android:rotation="180"
+        android:layout_marginBottom="10dp"
+        app:layout_constraintBottom_toBottomOf="@id/innerCircle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        />
+
+
+
+    <ImageView
+        android:id="@+id/infiniteSymbol"
+        android:layout_width="100dp"
+        android:layout_height="50dp"
+        android:background="@drawable/infinite"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <TextView
+        android:id="@+id/predictionT"
+        android:layout_width="100dp"
+        android:layout_height="150dp"
+        android:text="teste"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:textSize="25sp"
+        app:layout_constraintBottom_toBottomOf="@id/triangle"
+        app:layout_constraintEnd_toEndOf="@id/triangle"
+        app:layout_constraintStart_toStartOf="@id/triangle"
+        app:layout_constraintTop_toTopOf="@id/triangle" />
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
