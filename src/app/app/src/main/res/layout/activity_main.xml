@@ -8,7 +8,22 @@
     tools:context=".MainActivity"
     android:background="@drawable/background">
 
+
+    <TextView
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content"
+        android:text="Ask a Question... \n Get an Answer"
+        android:textSize="50sp"
+        android:textColor="@color/white"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/whiteCircle"
+
+        />
+
     <ImageView
+        android:id="@+id/whiteCircle"
         android:layout_width="420dp"
         android:layout_height="420dp"
         android:background="@drawable/circle"
@@ -69,7 +84,7 @@
         android:id="@+id/predictionT"
         android:layout_width="100dp"
         android:layout_height="150dp"
-        android:text="teste"
+        android:text=""
         android:textColor="@color/white"
         android:gravity="center"
         android:textSize="25sp"
@@ -79,6 +94,20 @@
         app:layout_constraintTop_toTopOf="@id/triangle" />
 
 
+    <Button
+        android:id="@+id/askBtn"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:text="Ask"
+        android:backgroundTint="@color/blue"
+        android:textSize="50sp"
+        android:textColor="@color/white"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/whiteCircle"
+        app:layout_constraintBottom_toBottomOf="parent"
+
+        />
 
 
 
